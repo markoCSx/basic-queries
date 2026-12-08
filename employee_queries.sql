@@ -1,0 +1,21 @@
+/* QUESTION 11 EMPLOYEE NAMES */
+USE northwind;
+SELECT FirstName, LastName
+FROM employees;
+
+/* QUESTION 12 EMPLOYEES WITH MANAGER IN THEIR TITLE */
+USE northwind;
+SELECT FirstName, LastName
+FROM employees
+WHERE Title LIKE '%manager%';
+
+/* QUESTION 13 DISPLAY DISTINCT EMPLOYEE TITLES */
+USE northwind;
+SELECT DISTINCT Title
+FROM employees;
+
+/* QUESTION 14 EMPLOYEES WITH SALARIES BETWEEN 2000 AND 2500 */
+USE northwind;
+SELECT FirstName, LastName, Salary
+FROM employees
+WHERE Salary BETWEEN 2000 and 2500;
