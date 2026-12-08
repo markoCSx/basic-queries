@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/01_northwind_merchandise.sql" value="3b49ede4-b317-40fe-a661-bc6c57bc4f76" />
+    <file url="file://$PROJECT_DIR$/02_product_list.sql" value="3b49ede4-b317-40fe-a661-bc6c57bc4f76" />
+    <file url="file://$PROJECT_DIR$/09_categories.sql" value="3b49ede4-b317-40fe-a661-bc6c57bc4f76" />
+    <file url="file://$PROJECT_DIR$/employee_queries.sql" value="3b49ede4-b317-40fe-a661-bc6c57bc4f76" />
+    <file url="file://$PROJECT_DIR$/northwind_suppliers.sql" value="3b49ede4-b317-40fe-a661-bc6c57bc4f76" />
+  </component>
+</project>
